@@ -180,6 +180,7 @@ Source : « Building effective agents » (Anthropic).
 - **Sonde de contamination :** avant de mesurer, demander au modèle la réponse sans aucune donnée (« Qui a gagné le Ballon d'Or 2026 ? »). S'il sait, le test ne vaut rien.
 - **Un LLM n'est pas déterministe :** deux appels donnent deux réponses (écart 18, puis 8). Un seul appel n'est pas une mesure : on répète et on fait la moyenne.
 - **Budget :** réponses en cache sur disque (même prompt, même modèle : pas de nouvel appel), tokens affichés, journal des appels. Pour tester le code, on rejoue le cache.
+- **Cache par empreinte :** nom du fichier = `sha256(modèle + prompt + schéma)`. Même entrée → même code ; une lettre changée (ou un autre modèle) → code différent → pas de fichier → nouvel appel. On ne compare jamais les prompts entre eux, on compare leurs empreintes.
 
 ```python
 if __name__ == "__main__":   # vrai seulement avec "python fichier.py"
