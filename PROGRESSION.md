@@ -55,7 +55,7 @@ Une question flash au « on reprend » sur une notion dont la date est passée (
 | Workflow contre agent (qui choisit le chemin ?) | 2026-11-16 |
 | Les 5 patterns de « Building effective agents » (noms + quand les utiliser) | 2026-11-16 |
 | Contamination par la mémoire du LLM, et ses parades | 2026-11-23 (réussie le 16/11 : repérée seul avant le premier appel) |
-| Eval honnête : ne jamais changer la prédiction après avoir vu la vérité terrain | 2026-11-16 |
+| Eval honnête : ne jamais changer la prédiction après avoir vu la vérité terrain | 2026-11-29 (à moitié le 27/11 : comparabilité vue, fuite de la vérité terrain oubliée) |
 
 ## Historique des sessions
 
